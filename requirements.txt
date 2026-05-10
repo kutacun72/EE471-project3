@@ -1,0 +1,11 @@
+gradio
+pillow
+numpy
+torch
+torchaudio
+diffusers
+transformers
+accelerate
+safetensors
+sentencepiece
+imageio-ffmpeg
