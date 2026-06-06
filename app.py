@@ -875,4 +875,5 @@ with gr.Blocks(title="RoboMunch") as demo:
         )
 
 
-demo.launch(css=custom_css)
+if __name__ == "__main__":
+    demo.launch(css=custom_css)

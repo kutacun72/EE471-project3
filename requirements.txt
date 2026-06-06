@@ -9,3 +9,6 @@ accelerate
 safetensors
 sentencepiece
 imageio-ffmpeg
+fastapi
+uvicorn
+python-multipart
